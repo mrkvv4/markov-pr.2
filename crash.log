@@ -1,1 +1,4 @@
-
+java.lang.NullPointerException: Attempt to invoke virtual method 'java.lang.String com.example.User.getName()' on a null object reference
+	at com.example.ui.ProfileActivity.bindUser(ProfileActivity.kt:84)
+	at com.example.ui.ProfileActivity.onCreate(ProfileActivity.kt:41)
+	at android.app.Activity.performCreate(Activity.java:8595)
